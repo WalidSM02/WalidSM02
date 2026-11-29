@@ -13,10 +13,10 @@ I build **machine learning and computer vision systems that run on the edge**: m
 
 ### 🧰 Tech stack
 
-**ML & data:** Python · scikit-learn · TensorFlow · PyTorch · NumPy · Pandas · SQL
-**Computer vision:** OpenCV DNN · MobileNet-SSD · CAM / Eigen-CAM · ONNX
-**Edge & IoT:** Raspberry Pi · ESP32 · Firebase · NFC
-**Other:** Gemini API · Android (Kotlin) · Git
+- **ML & data:** Python · scikit-learn · TensorFlow · PyTorch · NumPy · Pandas · SQL
+- **Computer vision:** OpenCV DNN · MobileNet-SSD · CAM / Eigen-CAM · ONNX
+- **Edge & IoT:** Raspberry Pi · ESP32 · Firebase · NFC
+- **Other:** Gemini API · Android (Kotlin) · Git
 
 ---
 
